@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>esanyalingeshwarar.org</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">ஓம்</span><span><strong>ஈசான்யலிங்கேஸ்வரர்</strong><small>அறக்கட்டளை</small></span></a>
+    <button class="nav-toggle" data-nav-toggle aria-label="மெனு திறக்க">☰</button>
+    <nav class="main-nav" data-nav>
+      <a href="index.html">முகப்பு</a><a href="about.html">கோவில் வரலாறு</a><a href="pooja.html">பூஜை நேரம்</a><a href="festivals.html">விழாக்கள்</a><a href="gallery.html">புகைப்படங்கள்</a><a href="donation.html">நன்கொடை</a><a href="receipts-list.html" class="active">ரசீதுகள்</a><a href="admin.html">நிர்வாகம்</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="page-title">
+      <p class="eyebrow">Receipt List</p>
+      <h1>அனைத்து நன்கொடை ரசீதுகள்</h1>
+      <p>Admin login செய்த பிறகு அனைத்து நன்கொடை மற்றும் மாத சந்தா ரசீதுகளையும் இங்கே பார்க்கலாம்.</p>
+    </section>
+
+    <section class="section-wrap receipt-list-layout">
+      <div class="list-tools">
+        <a class="btn primary" href="donation.html">புதிய நன்கொடை பதிவு</a>
+        <button class="btn secondary" type="button" data-print-receipts>பட்டியல் Print / PDF</button>
+      </div>
+
+      <div class="table-wrap subscription-table">
+        <table>
+          <thead>
+            <tr>
+              <th>வரிசை</th>
+              <th>ரசீது எண்</th>
+              <th>தேதி</th>
+              <th>பெயர்</th>
+              <th>மொபைல்</th>
+              <th>வகை</th>
+              <th>சந்தா</th>
+              <th>கட்டண நிலை</th>
+              <th>தொகை</th>
+            </tr>
+          </thead>
+          <tbody data-all-receipts-list>
+            <tr><td colspan="9">இன்னும் ரசீது பதிவு இல்லை.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="empty-state" data-all-receipts-empty hidden>இன்னும் நன்கொடை ரசீது பதிவு இல்லை.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>© 2026 அருள்மிகு ஈசான்யலிங்கேஸ்வரர் அறக்கட்டளை.</p></footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

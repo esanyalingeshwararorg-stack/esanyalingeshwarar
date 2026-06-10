@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>esanyalingeshwarar.org</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">ஓம்</span><span><strong>ஈசான்யலிங்கேஸ்வரர்</strong><small>அறக்கட்டளை</small></span></a>
+    <button class="nav-toggle" data-nav-toggle aria-label="மெனு திறக்க">☰</button>
+    <nav class="main-nav" data-nav>
+      <a href="index.html">முகப்பு</a><a href="about.html">கோவில் வரலாறு</a><a href="pooja.html">பூஜை நேரம்</a><a href="festivals.html">விழாக்கள்</a><a href="gallery.html">புகைப்படங்கள்</a><a href="donation.html" class="active">நன்கொடை</a><a href="contact.html">தொடர்பு</a><a href="admin.html">நிர்வாகம்</a>
+    </nav>
+  </header>
+  <main class="page">
+    <section class="page-title">
+      <p class="eyebrow">ஆன்லைன் சேவை</p>
+      <h1>நன்கொடை மற்றும் மாத சந்தா</h1>
+      <p>நித்ய பூஜை, அன்னதானம், விளக்கு பூஜை, விழா உபயம் ஆகியவற்றிற்கு நன்கொடை பதிவு செய்யலாம்.</p>
+    </section>
+    <section class="section-wrap donate-layout">
+      <form class="form-card" data-donation-form>
+        <label>பக்தர் பெயர்<input type="text" name="donorName" aria-label="பக்தர் பெயர்" required></label>
+        <label>மொபைல் எண்<input type="tel" name="phone" aria-label="மொபைல் எண்" required></label>
+        <label>மின்னஞ்சல்<input type="email" name="email" aria-label="மின்னஞ்சல்" placeholder="optional@example.com"></label>
+        <label>நன்கொடை வகை
+          <select name="purpose" aria-label="நன்கொடை வகை" required>
+            <option value="நித்ய பூஜை">நித்ய பூஜை</option>
+            <option value="அன்னதானம்">அன்னதானம்</option>
+            <option value="விளக்கு பூஜை">விளக்கு பூஜை</option>
+            <option value="விழா உபயம்">விழா உபயம்</option>
+            <option value="மாத சந்தா">மாத சந்தா</option>
+          </select>
+        </label>
+        <label>தொகை ரூ.<input type="number" name="amount" aria-label="தொகை ரூ." min="1" value="501" required></label>
+        <label class="check-row"><input type="checkbox" name="subscription"> மாதாந்திர சந்தாவாக அமைக்கவும்</label>
+        <div class="payment-actions">
+          <button class="btn secondary" type="button" data-gpay-pay>GPay மூலம் செலுத்து</button>
+          <button class="btn primary" type="submit">ரசீது உருவாக்கு</button>
+        </div>
+        <p class="hint" data-payment-hint>GPay button UPI payment link திறக்கும். ரசீது எண் நாள்-அடிப்படையில் தானாக உருவாகும்.</p>
+        <a class="text-link" href="subscriptions.html">மாத சந்தா ரசீது பட்டியல் பார்க்க →</a>
+      </form>
+      <div class="payment-card">
+        <h2>Payment Integration</h2>
+        <p>இங்கு Google Pay / UPI payment link மற்றும் QR code இணைக்கப்பட்டுள்ளது. QR-ஐ scan செய்து நேரடியாக செலுத்தலாம்.</p>
+        <figure class="qr-card">
+          <img src="assets/images/googlepay-qr.png" alt="Google Pay UPI QR code">
+          <figcaption>Scan to pay with any UPI app</figcaption>
+        </figure>
+        <div class="upi-box">
+          <span>UPI ID</span>
+          <strong>temple123@56</strong>
+        </div>
+        <p class="hint">Production-ல் client-side success மட்டும் நம்ப வேண்டாம். Server callback/webhook மூலம் payment status சரிபார்க்கவும்.</p>
+      </div>
+    </section>
+  </main>
+  <a class="whatsapp-float" href="https://wa.me/+919600511337" target="_blank" rel="noopener">☎</a>
+  <footer class="site-footer"><p>© 2026 அருள்மிகு ஈசான்யலிங்கேஸ்வரர் அறக்கட்டளை.</p></footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>esanyalingeshwarar.org</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">ஓம்</span><span><strong>ஈசான்யலிங்கேஸ்வரர்</strong><small>அறக்கட்டளை</small></span></a>
+    <button class="nav-toggle" data-nav-toggle aria-label="மெனு திறக்க">☰</button>
+    <nav class="main-nav" data-nav>
+      <a href="index.html">முகப்பு</a><a href="about.html">கோவில் வரலாறு</a><a href="pooja.html">பூஜை நேரம்</a><a href="festivals.html">விழாக்கள்</a><a href="gallery.html">புகைப்படங்கள்</a><a href="donation.html">நன்கொடை</a><a href="contact.html">தொடர்பு</a><a href="admin.html" class="active">நிர்வாகம்</a>
+    </nav>
+  </header>
+
+  <main class="page admin-page">
+    <section class="page-title">
+      <p class="eyebrow">Admin Panel</p>
+      <h1>கோவில் நிர்வாக பலகை</h1>
+      <p>Admin login செய்த பிறகு மட்டும் பூஜை நேரம், விழா அறிவிப்பு, புகைப்படம் மற்றும் மாத சந்தா ரசீது பட்டியலை நிர்வகிக்கலாம்.</p>
+    </section>
+
+    <section class="section-wrap admin-login-wrap" data-admin-login-panel>
+      <form class="form-card admin-login-card" data-admin-login-form>
+        <h2>Admin Login</h2>
+        <label>Username<input type="text" name="username" aria-label="Username" autocomplete="username" required></label>
+        <label>Password<input type="password" name="password" aria-label="Password" autocomplete="current-password" required></label>
+        <button class="btn primary" type="submit">Login</button>
+        <p class="hint">Only the authorized admin account can access this page.</p>
+        <p class="form-status" data-admin-login-status></p>
+      </form>
+    </section>
+
+    <section class="section-wrap admin-dashboard" data-admin-dashboard hidden>
+      <div class="admin-topbar">
+        <div>
+          <p class="eyebrow">Logged in</p>
+          <h2>Admin Controls</h2>
+        </div>
+        <button class="btn secondary" type="button" data-admin-logout>Logout</button>
+      </div>
+
+      <div class="stats-grid">
+        <article><span>இன்று நன்கொடை</span><strong data-today-donation>₹0</strong><a class="mini-link" href="receipts-list.html">அனைத்து ரசீதுகள்</a></article>
+        <article><span>மாத சந்தா</span><strong data-subscription-count>0</strong><a class="mini-link" href="subscriptions.html">ரசீது பட்டியல்</a></article>
+        <article><span>விழா பதிவு</span><strong data-festival-count>0</strong></article>
+        <article><span>புகைப்படங்கள்</span><strong data-gallery-count>0</strong></article>
+      </div>
+
+      <div class="admin-control-grid">
+        <form class="form-card" data-admin-amount-form>
+          <h2>Donation Amount மாற்ற</h2>
+          <label>Default தொகை ரூ.<input type="number" name="amount" min="1" required></label>
+          <button class="btn primary" type="submit">தொகை சேமிக்க</button>
+          <p class="form-status" data-amount-status></p>
+        </form>
+
+        <form class="form-card" data-admin-pooja-form>
+          <h2>பூஜை நேரம் மாற்ற</h2>
+          <label>பூஜை பெயர்<input type="text" name="name" required></label>
+          <label>நேரம்<input type="text" name="time" placeholder="6:00 AM - 7:00 AM" required></label>
+          <label>விவரம்<textarea name="details" rows="3" required></textarea></label>
+          <button class="btn primary" type="submit">பூஜை நேரம் சேமிக்க</button>
+          <p class="form-status" data-pooja-status></p>
+        </form>
+
+        <form class="form-card" data-admin-festival-form>
+          <h2>விழா அறிவிப்பு சேர்க்க</h2>
+          <label>விழா தலைப்பு<input type="text" name="title" required></label>
+          <label>தேதி<input type="date" name="date" required></label>
+          <label>விவரம்<textarea name="body" rows="3" required></textarea></label>
+          <button class="btn primary" type="submit">விழா சேமிக்க</button>
+          <p class="form-status" data-festival-status></p>
+        </form>
+
+        <form class="form-card" data-admin-gallery-form>
+          <h2>புகைப்படம் சேர்க்க</h2>
+          <label>புகைப்பட தலைப்பு<input type="text" name="title" required></label>
+          <label>Image URL<input type="url" name="imageUrl" placeholder="https://example.com/photo.jpg" required></label>
+          <button class="btn primary" type="submit">புகைப்படம் சேமிக்க</button>
+          <p class="hint">Static demo என்பதால் image URL மூலம் புகைப்படம் சேர்க்கப்படுகிறது.</p>
+          <p class="form-status" data-gallery-status></p>
+        </form>
+      </div>
+
+      <div class="admin-manage-grid">
+        <section class="form-card manage-card">
+          <h2>பூஜை நேரம் நிர்வகிக்க</h2>
+          <div data-admin-pooja-manager></div>
+        </section>
+
+        <section class="form-card manage-card">
+          <h2>விழா அறிவிப்பு நிர்வகிக்க</h2>
+          <div data-admin-festival-manager></div>
+        </section>
+
+        <section class="form-card manage-card">
+          <h2>புகைப்படம் நிர்வகிக்க</h2>
+          <div data-admin-gallery-manager></div>
+        </section>
+      </div>
+
+      <div class="table-wrap admin-table">
+        <h2>சமீபத்திய மாத சந்தா ரசீதுகள்</h2>
+        <p><a class="text-link" href="receipts-list.html">அனைத்து நன்கொடை ரசீதுகள் பார்க்க →</a></p>
+        <table>
+          <thead><tr><th>ரசீது</th><th>பெயர்</th><th>மொபைல்</th><th>வகை</th><th>தொகை</th></tr></thead>
+          <tbody data-admin-subscription-list>
+            <tr><td colspan="5">இன்னும் மாத சந்தா ரசீது இல்லை.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>© 2026 அருள்மிகு ஈசான்யலிங்கேஸ்வரர் அறக்கட்டளை.</p></footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
